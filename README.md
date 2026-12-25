@@ -6,6 +6,8 @@ L'Ancura is a data product that turns French open data into a clear, readable as
 
 Website: <https://www.lancura.fr>
 
+![L'Ancura home page](assets/home.png)
+
 ## Context
 
 Buying a rental property is one of the largest financial decisions most people make, and it is still largely based on a few listings and a visit. The relevant information is public but scattered across many portals and formats. L'Ancura brings it together so that the decision is an informed one.
@@ -19,11 +21,18 @@ Buying a rental property is one of the largest financial decisions most people m
 
 ## Scope
 
-- Property-level scoring across twelve dimensions, weighted by investor profile
-- Investor profile questionnaire
+Online today, in French and English:
+
+- Investor profile questionnaire: a few minutes to get one of nine profiles and matching cities, among more than 1,200 across France
+- A sample property sheet, scored across twelve dimensions and weighted by investor profile
+- Price pages for a first set of cities
+
+Built, and opening at launch:
+
+- Address and property search
 - Side-by-side comparison and PDF export
-- Coverage extended region by region
-- French and English
+
+![Investor profile questionnaire](assets/questionnaire.png)
 
 ## Stack
 
