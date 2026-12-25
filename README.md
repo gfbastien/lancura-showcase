@@ -1,10 +1,12 @@
 # L'Ancura
 
+> **This is a showcase repository.** It presents the L'Ancura project and contains no source code. The code, data pipeline and scoring method are kept in a private repository.
+>
+> See the product live: [www.lancura.fr](https://www.lancura.fr)
+
 Seeing a property clearly before buying it.
 
 L'Ancura is a data product that turns French open data into a clear, readable assessment of a rental investment: what makes a location attractive, what calls for caution, and how it compares with its surroundings.
-
-Website: <https://www.lancura.fr>
 
 ![L'Ancura home page](assets/home.png)
 
@@ -34,13 +36,9 @@ Built, and opening at launch:
 
 ![Investor profile questionnaire](assets/questionnaire.png)
 
-## Stack
+## Built with
 
 Python, SQL, PostgreSQL / PostGIS, server-rendered web interface.
-
-## Repository
-
-This repository is a public showcase. The source code and methodology are kept in a private repository.
 
 ## About
 
